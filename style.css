@@ -1,0 +1,64 @@
+*{
+  box-sizing: border-box;
+}
+/*voy a centrar la pantalla*/
+body{
+    display:flex; /*Aqui hare que el body sea flexible
+    para centrar mi unico contenedor main osea ordenarlo*/
+    align-items:center;/*Aqui voy a centrar mi unico
+    elemento main horizontal para que quede en el centro*/
+    justify-content:center;/*Justify-content va ahora
+    centrar pero verticalmente el elemento main*/
+    height:100vh;/*Le establezco de una altura de 100vh
+    osea que ocupe toda la altura de la pantalla del usuario*/
+    background-color:#f3f4f6;/*Le establezco un fondo gris suave al body*/
+}
+.weather-container{
+    background-color:white;/*Le establezco un fondo
+    blanco a mi elemento main con clase .weather-container */
+    box-shadow:0 0 10px rgba(0,0,0,0.5);/* utilizo 
+    box shadow para darle un sombreado a mi contenedor*/
+    width:400px;/*Le establezco un ancho de 400px*/
+    display:flex;/*Ahora quiero que mi contenedor
+    sea flexbile*/
+    flex-direction: column;/*Quiero que esten en 
+    direccion columna*/
+    justify-content: center;/*Justify content
+    para que horizontalmente quede centrado*/
+    align-items: center;/*con align items quede vertical
+    mente centrado*/
+    gap:20px;
+    padding:1.5rem;/*Agregue un espacio interno 
+    de 1.5rem*/
+    border-radius:20px /*Agregarle al elemento main
+    una esquina redondeada de 20 pixeles*/
+}
+#latitude-input{
+    width:100%;/* le establezcp al input un ancho de
+    100 porciento*/
+    padding:12px;/*El espacio interno 12 pixeles*/
+    border:1px solid #ccc;/*un borde 1 pixel de
+    grosor de forma solid con color gris claro*/
+    border-radius:8px;/*y le agrego un borde redondeado
+    de 8 pixeles*/
+    font-size:16px;/*un tamaño de fuente de 16 pixeles*/
+}
+#longitude-input{
+    width:100%;/*le agrego a este input un ancho igual
+    de 100 por ciento*/
+    padding:12px;/*igual un espaciado interno de 12 pixeles*/
+    border:1px solid #ccc;/*un borde un 1 pixel de groso
+    con color gris claro*/
+    border-radius:8px;/*un borde redondeado de 8px*/
+    font-size:16px;/*un tamaño de fuente igual de 16 pixeles*/
+}
+.btn-primary{
+    width:50%; /*en este boton le agregue un ancho de
+    50 porciento*/
+    padding:12px;/*un espaciado interno de 12 pixeles*/
+    border:1px solid #ccc;/*vuelvo asignarle un borde
+    1 pixel en forma de solid con color gris claro*/
+    border-radius:8px;/*un borde redondeado de 8 pixeles*/
+    color:white;/*un color de fuente blanco*/
+    background-color:green;/*un color de fondo verde*/
+}
