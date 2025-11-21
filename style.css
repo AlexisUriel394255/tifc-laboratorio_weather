@@ -1,7 +1,7 @@
 *{
   box-sizing: border-box;
 }
-/*voy a centrar la pantalla*/
+ /* voy a centrar la pantalla*/
 body{
     display:flex; /*Aqui hare que el body sea flexible
     para centrar mi unico contenedor main osea ordenarlo*/
